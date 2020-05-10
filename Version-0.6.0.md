@@ -1,5 +1,7 @@
 ## Version 0.6.0
 
+Play video: https://www.youtube.com/watch?v=A8feGXnssuM
+
 ### Control by mouse
 
 You can move the player character by clicking near tiles, and Ctrl + left click to shoot with ranged weapons, Shift + left click to use tools.
