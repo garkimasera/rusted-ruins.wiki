@@ -1,10 +1,22 @@
+## Version 0.7.0
+
+* Implement respawn
+* Add new creation kind
+* Add facility items for creation
+* Implement skills for creation
+* Improve creation UI
+* Implement skill learning items
+* Add readable items
+
+[More details](../Version-0.7.0)
+
 ## Version 0.6.0
 
 * Home
 * Improve Item UI
 * Mouse Based UI
 
-[More details](https://github.com/garkimasera/rusted-ruins/wiki/Version-0.6.0)
+[More details](../Version-0.6.0)
 
 ## Version 0.5.0
 
