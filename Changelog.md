@@ -8,7 +8,7 @@
 * Implement skill learning items
 * Add readable items
 
-[More details](../Version-0.7.0)
+[More details](Version-0.7.0)
 
 ## Version 0.6.0
 
@@ -16,7 +16,7 @@
 * Improve Item UI
 * Mouse Based UI
 
-[More details](../Version-0.6.0)
+[More details](Version-0.6.0)
 
 ## Version 0.5.0
 
