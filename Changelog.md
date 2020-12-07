@@ -1,3 +1,16 @@
+## Version 0.8.0
+
+* Displaying damege on main screen
+* Add target selection after using items
+* Add UI to display the current weapons and tool
+* Add a tool to mine
+* Add mining and a tool to mine
+* The first quest for tutorial
+* Add new an item (magic device) to search enemy characters.
+* Many internal changes
+
+[More details](Version-0.8.0)
+
 ## Version 0.7.0
 
 * Implement respawn
