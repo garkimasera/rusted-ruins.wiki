@@ -1,3 +1,31 @@
+## Version 0.10.0
+
+- Use RON format for obj input instead of TOML
+- Use RustPython for game script
+- ItemAttribute generation and Attributes for ItemObj
+  - Deconstruct scrap items
+  - Harvestable plant items
+- Basic agriculture
+- Better enemy AI
+  - Pathfinding
+  - NPC ranged attack
+  - Enemy detection 
+- Wilderness item generation
+
+[More details](Version-0.10.0)
+
+## Version 0.9.0
+
+* Throwing items
+* Vein tile generation on maps
+* Player action shortcut toolbar
+* Basic Art/Pharmacy Recipes
+* Wilderness map generation
+* Display HP healing value
+* Deb package
+
+[More details](Version-0.9.0)
+
 ## Version 0.8.0
 
 * Displaying damege on main screen
