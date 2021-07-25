@@ -23,4 +23,5 @@ Some enemies use ranged weapon.
 
 ## Internal changes
 
+* Use [RustPython](https://github.com/RustPython/RustPython) for script
 * Dependencies update
