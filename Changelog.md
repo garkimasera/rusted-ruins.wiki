@@ -1,3 +1,16 @@
+## Version 0.11.0
+
+- Food item rotting
+- Container items
+  - Ice box
+  - Compost bin
+  - Seed maker
+- Factions
+- Ally npcs
+  - Pack animal
+- Character level 
+- Character trait
+
 ## Version 0.10.0
 
 - Use RON format for obj input instead of TOML
