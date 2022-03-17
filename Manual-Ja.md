@@ -8,9 +8,18 @@
 
 ## 目次
 
-* [Rusted Ruins 説明書](#rusted-ruins-説明書)
-  * [ゲームのはじめ方](#ゲームのはじめ方)
-  * [キャラクター作成](#キャラクター作成)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [ゲームのはじめ方](#%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%81%AF%E3%81%98%E3%82%81%E6%96%B9)
+- [キャラクター作成](#%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E4%BD%9C%E6%88%90)
+  - [クラス選択](#%E3%82%AF%E3%83%A9%E3%82%B9%E9%81%B8%E6%8A%9E)
+  - [特性選択](#%E7%89%B9%E6%80%A7%E9%81%B8%E6%8A%9E)
+  - [名前入力](#%E5%90%8D%E5%89%8D%E5%85%A5%E5%8A%9B)
+- [操作方法](#%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
+- [アイテム](#%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## ゲームのはじめ方
 
@@ -36,4 +45,16 @@
 
 ## 操作方法
 
-## 世界の概要
+基本操作
+
+[[/images/4a56abf8.png]]
+
+いくつかのアクションは、タイル上で右クリックをすることで実行できます。
+
+- マップ境界での移動
+- 階段の使用
+- スキャン済のNPCの調査
+
+[[/images/4a5fb999.png]]
+
+## アイテム
