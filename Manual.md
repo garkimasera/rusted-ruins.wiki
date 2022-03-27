@@ -47,7 +47,7 @@ Class influences a character's attributes, skill bonuses, and initial equipments
 
 ### Trait
 
-Trait influences a character's attributes. Choose traits so that the repaining point equals zero.
+Trait influences a character's attributes. Choose traits so that the remaining point equals zero.
 
 ### Name input
 
@@ -146,7 +146,7 @@ Your PC starts wood cutting bys shift+left clicking to a tree when equipping "wo
 
 [[images/d58e69d9.png]]
 
-In cave dungeons, there are vein walls. you can mine by shift+left clicking when equipping "pickaxe" to get ore. Many clicking may be needed to destroy hard walls.
+In cave dungeons, there are walls that contains mineral veins. you can mine by shift+left clicking when equipping "pickaxe" to get ore. Many clicking may be needed to destroy hard walls.
 
 ## Ability
 
@@ -170,7 +170,7 @@ Towns are generated in the region map. Shopping, undertaking quests, and other a
 
 [[images/82908ae4.png]]
 
-You can receive quests by talking to an informants in town. Received quests can be viewed in the quests tab of the Information Window.
+You can receive quests by talking to an informants in a town. Received quests can be viewed in the quests tab of the Information Window.
 
 ## Home
 
